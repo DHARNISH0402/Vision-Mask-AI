@@ -1,0 +1,6 @@
+dataset/
+runs/
+__pycache__/
+*.pyc
+best.pt
+last.pt
